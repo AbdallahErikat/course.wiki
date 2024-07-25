@@ -1,5 +1,5 @@
 # Welcome to the course bash!
-_**_**#### what is git?**_**_
+#### what is git?
 wathc video [git](https://youtu.be/X6hbnkwJzgE?si=3_xhLtKRBHz8B-D2)
 
 `git init `
